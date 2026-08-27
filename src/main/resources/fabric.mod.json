@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "name": "Meteor Litematica Printer (Turbo)",
+  "id": "meteor-litematica-printer",
+  "version": "${version}",
+  "description": "High-speed printer for Litematica made with Meteor. Ported to 1.21.1 with air-place fixes.",
+  "authors": [
+    "kkllffaa",
+    "turbo-fork"
+  ],
+  "contact": {
+    "repo": "https://github.com/kkllffaa/meteor-litematica-printer"
+  },
+  "icon": "assets/meteor_litematica_printer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.kkllffaa.meteor_litematica_printer.Addon"
+    ]
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "${mc_version}",
+    "meteor-client": "*"
+  }
+}
